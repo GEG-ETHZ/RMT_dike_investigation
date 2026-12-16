@@ -1,0 +1,4 @@
+[core]
+    remote = gcs
+['remote "gcs"']
+    url = gs://geg-core-dev-dvc-remote/msc_theses/ramon_vanoli
