@@ -16,3 +16,12 @@ The Workflow of the Project is as follows
 5) Data editing with mtcode
 6) Forward/Inverse runs with ModEM
 7) Data and model visualization with MATLAB files
+
+## License
+The code in this repository is licensed under the [Apache License 2.0](LICENSE), except the
+`mtcode` folder: it is adapted from [mtcode](https://github.com/darcycordell/mtcode) and keeps that
+project's [GNU General Public License v3.0](mtcode/Documentation/license.txt), with the third-party
+licences listed in [mtcode/Documentation/license_attributions.txt](mtcode/Documentation/license_attributions.txt).
+
+The data of the thesis is licensed under the
+[Open Data Commons Attribution License (ODC-By) v1.0](https://opendatacommons.org/licenses/by/1-0/).
